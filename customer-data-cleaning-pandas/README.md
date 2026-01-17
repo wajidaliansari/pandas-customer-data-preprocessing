@@ -1,0 +1,2 @@
+This project demonstrates end-to-end data cleaning and analysis using Python Pandas on a real-world dirty customer dataset (300+ rows).
+The dataset contains common data quality issues such as missing values, duplicates, invalid ages, incorrect salary formats, inconsistent gender values, and wrong date entries.
